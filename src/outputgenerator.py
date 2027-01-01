@@ -571,7 +571,7 @@ def generate_apprise_message(
 
                 apprise_message = (
                     apprise_message
-                    + f"<b>Lat / Lon:</b> <pre>{latitude}</pre> / <pre>{longitude}</pre>"
+                    + f"<b>Lat / Lon:</b> {latitude} / {longitude}"
                 )
                 if aprs:
                     apprise_message = (
@@ -580,10 +580,10 @@ def generate_apprise_message(
                     )
                 apprise_message = apprise_message + newline
                 apprise_message = (
-                    apprise_message + f"<b>UTM:</b> <pre>{utm}</pre>" + newline
+                    apprise_message + f"<b>UTM:</b> {utm}" + newline
                 )
                 apprise_message = (
-                    apprise_message + f"<b>Grid:</b> <pre>{maidenhead}</pre>" + newline
+                    apprise_message + f"<b>Grid:</b> {maidenhead}" + newline
                 )
                 apprise_message = (
                     apprise_message + f"<b>Address:</b> {address}" + newline + newline
